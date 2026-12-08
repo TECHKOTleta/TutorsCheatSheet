@@ -1,10 +1,45 @@
 ﻿@page
 @model IndexModel
 @{
-    ViewData["Title"] = "Home page";
+    ViewData["Title"] = "Шпаргалки репетитора";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Шпаргалки репетитора</title>
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+
+        <h1>Шпаргалки репетитора</h1>
+
+        <div class="subjects">
+
+            <section class="subject-card">
+                <h2>Информатика</h2>
+                <div class="subject-buttons">
+                    <a href="informatics/general.html">Общее</a>
+                    <a href="informatics/oge.html">ОГЭ</a>
+                    <a href="informatics/ege.html">ЕГЭ</a>
+                </div>
+            </section>
+
+            <section class="subject-card">
+                <h2>Математика</h2>
+                <div class="subject-buttons">
+                    <a href="math/general.html">Общее</a>
+                    <a asp-page="Math_OGE_Common">ОГЭ</a>
+                    <a href="math/ege.html">ЕГЭ</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+</body>

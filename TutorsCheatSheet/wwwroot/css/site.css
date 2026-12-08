@@ -29,3 +29,151 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+/* конец шаблона VS */
+:root {
+    --yellow: #f2c14e;
+    --yellow-hover: #e5ad35;
+
+    --teal: #28666e;
+    --teal-hover: #1f5057;
+
+    --cream: #f4ede0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--teal);
+    font-family: Arial, sans-serif;
+}
+
+/* Навигация */
+
+.navbar-menu {
+    background-color: white;
+    padding: 10px 8%;
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    list-style: none;
+    margin-bottom: 0px;
+}
+
+    .navbar-menu > li {
+        border-radius: 10px;
+        padding: 10px 20px;
+    }
+
+    .navbar-menu > li:hover {
+        background-color: var(--yellow);
+    }
+
+        .navbar-menu > li > a {
+            font-size: 18px;
+            color: var(--teal);
+            text-decoration: none;
+        }
+.container .navbar-menu {
+    display: flex;
+    align-items: center;
+}
+
+.dropdown{
+    position: relative;
+}
+.dropdown-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding-top: 10px;
+    list-style: none;
+    min-width: 130px;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.dropdown:hover .dropdown-list {
+    display: block;
+}
+
+.dropdown-list a {
+    display: block;
+    padding: 10px 15px;
+    color: var(--teal);
+    text-decoration: none;
+}
+
+    .dropdown-list a:hover {
+        background-color: var(--yellow);
+    }
+
+
+/* Основная часть */
+
+.main-content {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+/* Колонки */
+
+.subjects {
+    display: flex;
+    gap: 30px;
+}
+
+.subject-card {
+    flex: 1;
+    min-height: 250px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+    .subject-card h2 {
+        font-size: 27px;
+        margin-bottom: 30px;
+    }
+
+/* Кнопки разделов */
+
+.subject-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+    .subject-buttons a {
+        display: block;
+        background-color: var(--yellow);
+        color: var(--teal);
+        text-decoration: none;
+        padding: 13px;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: background-color 0.2s, transform 0.2s;
+    }
+
+        .subject-buttons a:hover {
+            background-color: var(--yellow-hover);
+            transform: translateY(-2px);
+        }
+
