@@ -1,0 +1,248 @@
+﻿@page
+@model TutorsCheatSheet.Pages.Math.OGE.Math_OGE_1_flatsModel
+@{
+}
+
+<head>
+    <link rel="stylesheet" href="~/css/all_tasks.css" />
+    <script src="~/js/math/OGE/task1.js"></script>
+</head>
+<body>
+    <h1>
+        Задания 1-5: Квартиры и садовые участки
+    </h1>
+    <img class="task_img" src="~/imgs/math/OGE/task1-flats.png"/>
+
+    <h2>Задание 2: Плитка</h2>
+    <h3>Тротуарная плитка продается в упаковках по 4 штуки. Сколько упаковок плитки понадобилось, чтобы выложить все дорожки и площадку перед гаражом?</h3>
+    <div id="main_container" class="table_outer">
+        <div class="table_inner">
+            <table>
+                <tbody>
+                    <tr>
+                        <td><img class="table_img" src="~/imgs/math/OGE/task1-flats-tiles-var1.png"/></td>
+                        <td><img class="table_img" src="~/imgs/math/OGE/task1-flats-tiles-var2.png" /></td>
+                    </tr>
+                    <tr>
+                        <td><img class="table_img" src="~/imgs/math/OGE/task1-flats-tiles-var3.png" /></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="table_comment">
+            <h5>  64 + 26 = 90. 90 / 4 = 22.5. <b>Дробями упаковки не продаются!!!</b></h5>
+        </div>
+    </div>
+
+    <h2>Задание 3: Площадь/периметр</h2>
+    <h3>Найдите площадь, которую занимает жилой дом. Ответ дайте в квадратных метрах.</h3>
+    <h3>Найдите периметр фундамента жилого дома. Ответ дайте в метрах.</h3>
+    <div id="main_container" class="table_outer">
+            <img src="~/imgs/math/OGE/task1-flats-size.png" />
+        <div class="table_comment">
+            <h5>  Не путать площадь и периметр. <b>Не забывать домножать на размеры!</b></h5>
+        </div>
+    </div>
+
+    <h2>Задание 5.1: Стиральная машина</h2>
+    <h3>
+        В квартире планируется установить стиральную машину. Характеристики стиральных машин, условия подключения и доставки приведены в таблице. Планируется купить стиральную машину с фронтальной загрузкой вместимостью не менее 6 кг.
+        Сколько рублей будет стоить наиболее дешевый подходящий вариант вместе с подключением и доставкой?
+    </h3>
+    <div id="main_container" class="table_outer">
+        <div id="table_container" class="table_inner">
+        </div>
+        <div class="table_comment">
+            <button onclick="changeTable('original');">Начальная таблица</button>
+            <button onclick="changeTable('adjacent');">Смежная таблица</button>
+            <button onclick="changeTable('final');">Результат</button>
+        </div>
+    </div>
+
+    <template id="original">
+        <table>
+            <thead>
+                <tr>
+                    <th>Модель</th>
+                    <th>Вместимость барабана (кг)</th>
+                    <th>Тип загрузки</th>
+                    <th>Стоимость (руб.)</th>
+                    <th>Стоимость подключения (руб.)</th>
+                    <th>Стоимость доставки (% от стоимости машины)</th>
+                    <th>Габариты (высота × ширина × глубина, см)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>А</td>
+                    <td>7</td>
+                    <td>верт.</td>
+                    <td>28 000</td>
+                    <td>1700</td>
+                    <td>бесплатно</td>
+                    <td>85 × 60 × 45</td>
+                </tr>
+                <tr>
+                    <td>Б</td>
+                    <td>5</td>
+                    <td>фронт.</td>
+                    <td>24 000</td>
+                    <td>4500</td>
+                    <td>10</td>
+                    <td>85 × 60 × 40</td>
+                </tr>
+                <tr>
+                    <td>В</td>
+                    <td>5</td>
+                    <td>фронт.</td>
+                    <td>25 000</td>
+                    <td>5000</td>
+                    <td>10</td>
+                    <td>85 × 60 × 40</td>
+                </tr>
+                <tr>
+                    <td>Г</td>
+                    <td>6,5</td>
+                    <td>фронт.</td>
+                    <td>24 000</td>
+                    <td>4500</td>
+                    <td>10</td>
+                    <td>85 × 60 × 44</td>
+                </tr>
+                <tr>
+                    <td>Д</td>
+                    <td>6</td>
+                    <td>фронт.</td>
+                    <td>28 000</td>
+                    <td>1700</td>
+                    <td>бесплатно</td>
+                    <td>85 × 60 × 45</td>
+                </tr>
+                <tr>
+                    <td>Е</td>
+                    <td>6</td>
+                    <td>верт.</td>
+                    <td>27 600</td>
+                    <td>2300</td>
+                    <td>бесплатно</td>
+                    <td>89 × 60 × 40</td>
+                </tr>
+                <tr>
+                    <td>Ж</td>
+                    <td>6</td>
+                    <td>верт.</td>
+                    <td>27 585</td>
+                    <td>1900</td>
+                    <td>10</td>
+                    <td>89 × 60 × 40</td>
+                </tr>
+                <tr>
+                    <td>З</td>
+                    <td>6</td>
+                    <td>фронт.</td>
+                    <td>20 000</td>
+                    <td>6300</td>
+                    <td>15</td>
+                    <td>85 × 60 × 42</td>
+                </tr>
+                <tr>
+                    <td>И</td>
+                    <td>5</td>
+                    <td>фронт.</td>
+                    <td>27 000</td>
+                    <td>1800</td>
+                    <td>бесплатно</td>
+                    <td>85 × 60 × 40</td>
+                </tr>
+                <tr>
+                    <td>К</td>
+                    <td>5</td>
+                    <td>верт.</td>
+                    <td>27 000</td>
+                    <td>1800</td>
+                    <td>бесплатно</td>
+                    <td>85 × 60 × 40</td>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+    <template id="adjacent">
+        <table>
+            <thead>
+                <tr>
+                    <th>Модель</th>
+                    <th>Вместимость барабана (кг)</th>
+                    <th>Тип загрузки</th>
+                    <th>Стоимость (руб.)</th>
+                    <th>Стоимость подключения (руб.)</th>
+                    <th>Стоимость доставки (% от стоимости машины)</th>
+                    <th>Габариты (высота × ширина × глубина, см)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Г</td>
+                    <td>6,5</td>
+                    <td>фронт.</td>
+                    <td>24 000</td>
+                    <td>4500</td>
+                    <td>10</td>
+                    <td>85 × 60 × 44</td>
+                </tr>
+                <tr>
+                    <td>Д</td>
+                    <td>6</td>
+                    <td>фронт.</td>
+                    <td>28 000</td>
+                    <td>1700</td>
+                    <td>бесплатно</td>
+                    <td>85 × 60 × 45</td>
+                </tr>
+                <tr>
+                    <td>З</td>
+                    <td>6</td>
+                    <td>фронт.</td>
+                    <td>20 000</td>
+                    <td>6300</td>
+                    <td>15</td>
+                    <td>85 × 60 × 42</td>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+    <template id="final">
+        <table>
+            <thead>
+                <tr>
+                    <th>Стоимость (руб.)</th>
+                    <th>Стоимость подключения (руб.)</th>
+                    <th>Стоимость доставки (%)</th>
+                    <th>Сумма (руб.)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>24 000</td>
+                    <td>4500</td>
+                    <td>10</td>
+                    <td>30 900</td>
+                </tr>
+                <tr>
+                    <td>28 000</td>
+                    <td>1700</td>
+                    <td>бесплатно</td>
+                    <td>29 700</td>
+                </tr>
+                <tr>
+                    <td>20 000</td>
+                    <td>6300</td>
+                    <td>15</td>
+                    <td>29 300</td>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+
+    <script>changeTable('original');</script>
+</body>

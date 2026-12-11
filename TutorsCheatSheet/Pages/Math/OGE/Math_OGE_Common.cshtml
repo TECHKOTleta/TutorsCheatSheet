@@ -1,20 +1,19 @@
 ﻿@page
-@model TutorsCheatSheet.Pages.Math_OGE_CommonModel
-
+@model TutorsCheatSheet.Pages.Math.OGE.Math_OGE_CommonModel
 @{
     ViewData["Title"] = "Математика — ОГЭ";
 }
 
 <head>
-    <link rel="stylesheet" href="~/css/common.css" />
+    <link rel="stylesheet" href="~/css/common.css"/>
 </head>
 <main class="common-page">
     <h1 class="common-title">Математика — ОГЭ</h1>
 
     <section class="common-card">
         <div class="common-topic-list">
-            <a href="#" class="short">1-5. Путешествия</a>
-            <a href="#" class="short">1-5. Квартиры и садовые участки</a>
+            <a asp-page="/Math/OGE/Math_OGE_1_paths" class="short">1-5. Путешествия</a>
+            <a asp-page="/Math/OGE/Math_OGE_1_flats" class="short">1-5. Квартиры и садовые участки</a>
             <a href="#" class="short">1-5. Связь, шины, печки</a>
             <a href="#" class="short">6. Числа и вычисления</a>
             <a href="#" class="short">7. Числовые неравенства, координатная прямая</a>

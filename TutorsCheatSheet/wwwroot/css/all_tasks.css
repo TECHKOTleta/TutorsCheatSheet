@@ -1,0 +1,61 @@
+﻿.task_img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.table_img {
+    width: 100%;
+    height: auto;
+    position: center;
+}
+
+h2{
+    margin: 30px auto 10px;
+    text-align: center;
+}
+
+h5 {
+    margin: 0 10px;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid var(--teal);
+    padding: 8px;
+}
+
+th {
+    background-color: var(--yellow);
+}
+
+button {
+    background-color: var(--yellow);
+    color: var(--teal);
+    width: 60%;
+    aspect-ratio: 5/1;
+    border-radius: 15px;
+    margin: 5px 20%;
+}
+
+button:hover {
+    background-color: var(--yellow-hover);
+}
+
+.table_outer {
+    display: flex;
+}
+
+.table_inner {
+    width: 60%;
+}
+
+.table_comment {
+    width: 40%;
+}

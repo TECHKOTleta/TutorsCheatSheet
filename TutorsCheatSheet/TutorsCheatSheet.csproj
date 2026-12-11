@@ -6,4 +6,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="wwwroot\imgs\math\OGE\task1.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\css\math\OGE\" />
+  </ItemGroup>
+
 </Project>

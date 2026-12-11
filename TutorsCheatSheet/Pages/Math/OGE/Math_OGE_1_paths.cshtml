@@ -1,0 +1,163 @@
+﻿@page
+@model TutorsCheatSheet.Pages.Math.OGE.Math_OGE_1_pathscshtmlModel
+@{
+
+}
+<head>
+    <link rel="stylesheet" href="~/css/all_tasks.css" />
+    <script src="~/js/math/OGE/task1.js"></script>
+</head>
+<body>
+    <h1>
+        Задания 1-5: Путешествия
+    </h1>
+    <img class="task_img" src="~/imgs/math/OGE/task1.png"/>
+    <h2>
+        Задание 5: Таблицы
+    </h2>
+    <div id="main_container" class="table_outer">
+        <div id="table_container" class="table_inner">
+        </div>
+        <div class="table_comment">
+            <button onclick="changeTable('original');">Начальная таблица</button>
+            <button onclick="changeTable('adjacent');">Смежная таблица</button>
+            <button onclick="changeTable('final');">Результат</button>
+        </div>
+    </div>
+    
+    <template id="original">
+        <table>
+            <thead>
+                <tr>
+                    <th>Наименование продукта</th>
+                    <th>д. Ясная</th>
+                    <th>с. Майское</th>
+                    <th>д. Камышевка</th>
+                    <th>д. Хомяково</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Молоко (1 л)</td>
+                    <td>42</td>
+                    <td>38</td>
+                    <td>41</td>
+                    <td>33</td>
+                </tr>
+                <tr>
+                    <td>Хлеб (1 батон)</td>
+                    <td>25</td>
+                    <td>21</td>
+                    <td>29</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>Сыр «Российский» (1 кг)</td>
+                    <td>310</td>
+                    <td>320</td>
+                    <td>290</td>
+                    <td>280</td>
+                </tr>
+                <tr>
+                    <td>Говядина (1 кг)</td>
+                    <td>340</td>
+                    <td>380</td>
+                    <td>410</td>
+                    <td>390</td>
+                </tr>
+                <tr>
+                    <td>Картофель (1 кг)</td>
+                    <td>15</td>
+                    <td>20</td>
+                    <td>17</td>
+                    <td>18</td>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+    <template id="adjacent">
+        <table>
+            <thead>
+                <tr>
+                    <th>Кол-во</th>
+                    <th>Наименование продукта</th>
+                    <th>д. Ясная</th>
+                    <th>с. Майское</th>
+                    <th>д. Камышевка</th>
+                    <th>д. Хомяково</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2</td>
+                    <td>Молоко (1 л)</td>
+                    <td>42</td>
+                    <td>38</td>
+                    <td>41</td>
+                    <td>33</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Говядина (1 кг)</td>
+                    <td>340</td>
+                    <td>380</td>
+                    <td>410</td>
+                    <td>390</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Картофель (1 кг)</td>
+                    <td>15</td>
+                    <td>20</td>
+                    <td>17</td>
+                    <td>18</td>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+    <template id="final">
+        <table>
+            <thead>
+                <tr>
+                    <th>Наименование продукта</th>
+                    <th>д. Ясная</th>
+                    <th>с. Майское</th>
+                    <th>д. Камышевка</th>
+                    <th>д. Хомяково</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Молоко (1 л)</td>
+                    <td>84</td>
+                    <td>76</td>
+                    <td>82</td>
+                    <td>66</td>
+                </tr>
+                <tr>
+                    <td>Говядина (1 кг)</td>
+                    <td>1020</td>
+                    <td>1140</td>
+                    <td>1230</td>
+                    <td>1170</td>
+                </tr>
+                <tr>
+                    <td>Картофель (1 кг)</td>
+                    <td>30</td>
+                    <td>40</td>
+                    <td>34</td>
+                    <td>36</td>
+                </tr>
+                <tr>
+                    <th>Итого</th>
+                    <th>1134</th>
+                    <th>1256</th>
+                    <th>1346</th>
+                    <th>1272</th>
+                </tr>
+            </tbody>
+        </table>
+    </template>
+
+    <script>changeTable('original');</script>
+</body>
