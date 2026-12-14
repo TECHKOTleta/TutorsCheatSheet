@@ -1,0 +1,54 @@
+﻿@page
+@model TutorsCheatSheet.Pages.Math.OGE.Math_OGE_6Model
+@{
+    ViewData["Title"] = "Задание 6: Числа и вычисления";
+}
+
+<head>
+    <link rel="stylesheet" href="~/css/all_tasks.css" />
+</head>
+<body>
+    <h1>
+        Задание 6: Числа и вычисления
+    </h1>
+    <h2>
+        Обыкновенные дроби
+    </h2>
+    <div class="backing">
+        <h3>Сложение</h3>
+        <h4>
+            <sup>@Model.frac1_original.Nominator</sup>&frasl;<sub>@Model.frac1_original.Denominator</sub> + <sup>@Model.frac2_original.Nominator</sup>&frasl;<sub>@Model.frac2_original.Denominator</sub>
+            = <sup>@Model.frac1_normilized.Nominator</sup>&frasl;<sub>@Model.frac1_normilized.Denominator</sub> + <sup>@Model.frac2_normilized.Nominator</sup>&frasl;<sub>@Model.frac2_normilized.Denominator</sub>
+            = <sup>@Model.frac_final_plus.Nominator</sup>&frasl;<sub>@Model.frac_final_plus.Denominator</sub>
+            = @Model.frac_final_plus.get()
+        </h4>
+    </div>
+    <div class="backing">
+        <h3>Вычитание</h3>
+        <h4>
+            <sup>@Model.frac1_original.Nominator</sup>&frasl;<sub>@Model.frac1_original.Denominator</sub> - <sup>@Model.frac2_original.Nominator</sup>&frasl;<sub>@Model.frac2_original.Denominator</sub>
+            = <sup>@Model.frac1_normilized.Nominator</sup>&frasl;<sub>@Model.frac1_normilized.Denominator</sub> - <sup>@Model.frac2_normilized.Nominator</sup>&frasl;<sub>@Model.frac2_normilized.Denominator</sub>
+            = <sup>@Model.frac_final_minus.Nominator</sup>&frasl;<sub>@Model.frac_final_minus.Denominator</sub>
+            = @Model.frac_final_minus.get()
+        </h4>
+    </div>
+    <div class="backing">
+        <h3>Умножение</h3>
+        <h4>
+            <sup>@Model.frac1_original.Nominator</sup>&frasl;<sub>@Model.frac1_original.Denominator</sub> * <sup>@Model.frac2_original.Nominator</sup>&frasl;<sub>@Model.frac2_original.Denominator</sub>
+            = <sup>@Model.frac_final_mult.Nominator</sup>&frasl;<sub>@Model.frac_final_mult.Denominator</sub>
+            = @Model.frac_final_mult.get()
+        </h4>
+    </div>
+    <div class="backing">
+        <h3>Деление</h3>
+        <h4>
+            <sup>@Model.frac1_original.Nominator</sup>&frasl;<sub>@Model.frac1_original.Denominator</sub> : <sup>@Model.frac2_original.Nominator</sup>&frasl;<sub>@Model.frac2_original.Denominator</sub>
+            = <sup>@Model.frac1_normilized.Nominator</sup>&frasl;<sub>@Model.frac1_normilized.Denominator</sub> * <sup>@Model.frac2_normilized.Denominator</sup>&frasl;<sub>@Model.frac2_normilized.Nominator</sub>
+            = <sup>@Model.frac_final_div.Nominator</sup>&frasl;<sub>@Model.frac_final_div.Denominator</sub>
+            = @Model.frac_final_div.get()
+        </h4>
+    </div>
+    
+
+</body>

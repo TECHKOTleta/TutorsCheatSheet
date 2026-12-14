@@ -59,3 +59,10 @@ button:hover {
 .table_comment {
     width: 40%;
 }
+
+.backing {
+    background-color: var(--yellow);
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px 0px;
+}
